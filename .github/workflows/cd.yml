@@ -7,6 +7,9 @@ on:
 env:
   ARTIFACT_DIR: dist_artifact
 
+env:
+  PIP_UPLOADED_PRIOR_TO: P7D
+
 jobs:
   test:
     name: Run tests
